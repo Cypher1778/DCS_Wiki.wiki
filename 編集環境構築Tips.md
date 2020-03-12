@@ -7,21 +7,23 @@
 windows 上の Linux 仮想環境である WSL を利用したビルド方法
 
 ### WSL のセットアップ
-
+- PowerShell を管理者権限で起動し以下のコマンドを実行して Windows を再起動
+    ```
+    Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
+    ```
 - Microsoft Store から Ubuntu 18.04 LTS をインストール
-- WSL の username と password を設定
+- Ubuntu 18.04 LTS を立ち上げてWSL の username と password を設定
+- アプリケーションをアップデート
     ```
     sudo apt update
     sudo apt upgrade -y
     ```
+- python3 のインストール
+    ```
+    sudo apt install python3 -y
+    ```
 
-### python3 のインストール
-
-```
-sudo apt install python3 -y
-```
-
-### 作業ディレクトリでビルド
+### 作業ディレクトリでビルド(毎回)
 
 ```bash
 ./auto_build.sh
