@@ -4,6 +4,8 @@
 
 ## ビルド方法
 
+windows 上の Linux 仮想環境である WSL を利用したビルド方法
+
 ### WSL のセットアップ
 
 - Microsoft Store から Ubuntu 18.04 LTS をインストール
